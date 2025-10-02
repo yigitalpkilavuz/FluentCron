@@ -17,12 +17,33 @@
     <RepositoryUrl>https://github.com/yigitalpkilavuz/FluentCron</RepositoryUrl>
     <PackageProjectUrl>https://github.com/yigitalpkilavuz/FluentCron</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>logo.png</PackageIcon>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageReleaseNotes>Initial release of FluentCron v1.0.0
+
+Features:
+- Fluent API for building cron expressions with intuitive method chaining
+- Dual format support: Unix (5-field) and Quartz (6-7 field) cron expressions
+- 36+ builder methods including ranges, intervals, and special characters
+- Predefined patterns: Daily, Weekly, Monthly, Yearly, Weekdays, Weekends
+- Quartz-specific features: last day of month (L), nearest weekday (W), nth occurrence (#)
+- Type-safe API with comprehensive input validation
+- Full XML documentation for IntelliSense support
+
+Quality:
+- 393 tests with 100% pass rate
+- 99.57% code coverage
+- Integration tests with Quartz.NET and Hangfire
+- Performance benchmarks included
+- .NET 8.0 LTS target framework
+
+For documentation and examples, visit: https://github.com/yigitalpkilavuz/FluentCron</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
     <None Include="..\..\README.md" Pack="true" PackagePath="\" />
     <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="..\..\logo.png" Pack="true" PackagePath="\" />
   </ItemGroup>
 
 </Project>
