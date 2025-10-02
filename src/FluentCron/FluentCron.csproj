@@ -14,8 +14,8 @@
     <PackageTags>cron;fluent;builder;scheduling;quartz;unix;hangfire;expression</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryType>git</RepositoryType>
-    <RepositoryUrl>https://github.com/yigitalp/FluentCron</RepositoryUrl>
-    <PackageProjectUrl>https://github.com/yigitalp/FluentCron</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/yigitalpkilavuz/FluentCron</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/yigitalpkilavuz/FluentCron</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>

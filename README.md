@@ -214,4 +214,4 @@ Issues and PRs welcome! This is a straightforward library - if you need a featur
 
 ---
 
-Built with ❤️ by [Yigitalp Kilavuz](https://github.com/yigitalp)
+Built with ❤️ by [Yigitalp Kilavuz](https://github.com/yigitalpkilavuz)
