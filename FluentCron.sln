@@ -1,0 +1,66 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{F2F750A8-6B37-4C61-A7A5-AF82F1A7F000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentCron", "src\FluentCron\FluentCron.csproj", "{F0E82D88-C002-4B05-991F-4913E1BBD100}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "examples", "examples", "{0DBE3091-AADD-47B7-8A3C-22A1B722C17A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentCron.Examples", "examples\FluentCron.Examples\FluentCron.Examples.csproj", "{9F69B3C6-95F4-498B-915D-17DB756E2C7B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{87342CC8-107B-411B-AD7D-29DE39E81EE9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentCron.Tests", "tests\FluentCron.Tests\FluentCron.Tests.csproj", "{0D478CF9-F3DF-4302-B525-6A77B6ABCFC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentCron.IntegrationTests.Quartz", "tests\FluentCron.IntegrationTests.Quartz\FluentCron.IntegrationTests.Quartz.csproj", "{E7A854FE-454B-4E27-A3BC-DAA9E63B95ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentCron.IntegrationTests.Hangfire", "tests\FluentCron.IntegrationTests.Hangfire\FluentCron.IntegrationTests.Hangfire.csproj", "{03E1E75D-8495-424B-A77B-274ADE8FA589}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentCron.Benchmarks", "tests\FluentCron.Benchmarks\FluentCron.Benchmarks.csproj", "{95035464-559C-4155-9447-E48895E357BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F0E82D88-C002-4B05-991F-4913E1BBD100}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0E82D88-C002-4B05-991F-4913E1BBD100}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0E82D88-C002-4B05-991F-4913E1BBD100}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0E82D88-C002-4B05-991F-4913E1BBD100}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F69B3C6-95F4-498B-915D-17DB756E2C7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F69B3C6-95F4-498B-915D-17DB756E2C7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F69B3C6-95F4-498B-915D-17DB756E2C7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F69B3C6-95F4-498B-915D-17DB756E2C7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D478CF9-F3DF-4302-B525-6A77B6ABCFC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D478CF9-F3DF-4302-B525-6A77B6ABCFC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D478CF9-F3DF-4302-B525-6A77B6ABCFC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D478CF9-F3DF-4302-B525-6A77B6ABCFC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E7A854FE-454B-4E27-A3BC-DAA9E63B95ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7A854FE-454B-4E27-A3BC-DAA9E63B95ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7A854FE-454B-4E27-A3BC-DAA9E63B95ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7A854FE-454B-4E27-A3BC-DAA9E63B95ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03E1E75D-8495-424B-A77B-274ADE8FA589}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03E1E75D-8495-424B-A77B-274ADE8FA589}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03E1E75D-8495-424B-A77B-274ADE8FA589}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03E1E75D-8495-424B-A77B-274ADE8FA589}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95035464-559C-4155-9447-E48895E357BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95035464-559C-4155-9447-E48895E357BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95035464-559C-4155-9447-E48895E357BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95035464-559C-4155-9447-E48895E357BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F0E82D88-C002-4B05-991F-4913E1BBD100} = {F2F750A8-6B37-4C61-A7A5-AF82F1A7F000}
+		{9F69B3C6-95F4-498B-915D-17DB756E2C7B} = {0DBE3091-AADD-47B7-8A3C-22A1B722C17A}
+		{0D478CF9-F3DF-4302-B525-6A77B6ABCFC3} = {87342CC8-107B-411B-AD7D-29DE39E81EE9}
+		{E7A854FE-454B-4E27-A3BC-DAA9E63B95ED} = {87342CC8-107B-411B-AD7D-29DE39E81EE9}
+		{03E1E75D-8495-424B-A77B-274ADE8FA589} = {87342CC8-107B-411B-AD7D-29DE39E81EE9}
+		{95035464-559C-4155-9447-E48895E357BB} = {87342CC8-107B-411B-AD7D-29DE39E81EE9}
+	EndGlobalSection
+EndGlobal
